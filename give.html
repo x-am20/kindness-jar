@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Light | Leave Kindness</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="layout">
+  <aside id="sidebar"></aside>
+
+  <div class="content">
+
+  <header>
+    <h1>Leave a Little Kindness</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Write a note for someone</h2>
+      <p>Your words might be exactly what someone needs to hear today.</p>
+
+      <form id="give-form">
+        <label for="message">Your positive thought or message:</label>
+        <br>
+        <textarea id="message" name="message" rows="1" maxlength="500" required
+          placeholder="Write something kind..."></textarea>
+        <br><br>
+        <br>
+
+        <button type="submit">Place my message in the jar</button><br>
+        <p id="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <br><a href="receive.html">Receive a message</a> | 
+    <a href="index.html">Back to home</a>
+  </footer>
+  </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="js/firebase.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/give.js"></script>
+</body>
+</html>

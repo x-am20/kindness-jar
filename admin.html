@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Light | Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside id="sidebar"></aside>
+  <div class="content">
+    <header><h1>Admin</h1></header>
+
+    <main>
+      <section id="login-section">
+        <h2>Admin Login</h2>
+        <form id="login-form">
+          <input type="text" id="user-id" placeholder="Admin User ID" required title="Enter admin User ID"><br>
+          <input type="password" id="password" placeholder="Password" required title="Admin password"><br>
+          <button type="submit" title="Log in as admin">Log in</button>
+        </form>
+
+        <p id="login-status"></p>
+      </section>
+
+      <div id="admin-section" hidden>
+        <section>
+          <button type="button" id="refresh-btn">Refresh</button>
+          <button type="button" id="logout-btn">Log out</button>
+          <p id="status"></p>
+        </section>
+
+        <section id="edit-section" hidden>
+          <h2>Edit message</h2>
+          <textarea id="edit-text" rows="5" maxlength="500"></textarea><br>
+          <button type="button" id="save-btn">Save changes</button>
+          <button type="button" id="cancel-btn">Cancel</button>
+        </section>
+
+        <section>
+          <h2>All messages</h2>
+          <ul id="admin-list"></ul>
+        </section>
+      </div>
+
+    </main>
+    <footer><p>A Little Light — pass a little kindness on.</p></footer>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

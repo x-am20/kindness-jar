@@ -1,0 +1,688 @@
+
+/* =====================================
+   A LITTLE LIGHT - DREAMY PURPLE THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --purple-900: #302044;
+    --purple-700: #59416f;
+    --purple-600: #806394;
+    --purple-300: #d9c0e5;
+    --purple-200: #eadcf0;
+    --purple-100: #f7effa;
+    --pink: #f3c5df;
+    --text: #41344c;
+    --muted: #786b83;
+    --white: #ffffff;
+    --shadow: 0 12px 35px rgba(38, 23, 54, 0.16);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+    color: #f8eafa;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 10% 15%, rgba(139, 104, 161, .65), transparent 30rem),
+        radial-gradient(circle at 90% 80%, rgba(187, 113, 170, .48), transparent 30rem),
+        linear-gradient(135deg, #211831, #39264e, #51375f);
+
+    background-attachment: fixed;
+}
+
+/* [hidden] {
+    display: none !important;
+} */
+
+/* LAYOUT */
+
+.layout {
+    min-height: 100vh;
+    width: 100%;
+}
+
+.content {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header, main, footer {
+    width: min(100% - 36px, 850px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* HEADER */
+
+header {
+    padding: 48px 20px 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ffe5f2;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 3.8rem);
+    line-height: 1.2;
+    letter-spacing: 1px;
+    text-shadow: 0 0 22px rgba(255, 204, 235, .4);
+}
+
+header h1::before {
+    content: "✦ ";
+    color: #d8b5ed;
+    font-size: .55em;
+    vertical-align: middle;
+}
+
+header h1::after {
+    content: " ✦";
+    color: #d8b5ed;
+    font-size: .55em;
+    vertical-align: middle;
+}
+
+/* MAIN CONTENT */
+
+main {
+    flex: 1;
+    padding: 20px 20px 40px;
+}
+
+main > p:first-child em {
+    color: #f2cce8;
+    font-size: 1.1rem;
+}
+
+h2 {
+    color: #ffe2f1;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    line-height: 1.35;
+    margin-top: 0;
+}
+
+p {
+    margin-top: 8px;
+    margin-bottom: 14px;
+}
+
+/* GLASS CARDS */
+
+section {
+    margin: 0 auto 26px;
+    padding: 35px 30px;
+
+    background: rgba(255, 255, 255, .09);
+    border: 1px solid rgba(255, 255, 255, .17);
+    border-radius: 26px;
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow: var(--shadow);
+    text-align: center;
+
+    transition: transform .3s ease, background .3s ease;
+}
+
+section:hover {
+    background: rgba(255, 255, 255, .12);
+    transform: translateY(-3px);
+}
+
+section p {
+    color: #e8dced;
+}
+
+/* LINKS AND BUTTONS */
+
+a {
+    color: #f4cce7;
+    text-underline-offset: 4px;
+    transition: .3s;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+.btn, button {
+    display: inline-block;
+    margin: 8px 5px;
+    padding: 12px 23px;
+
+    border: 1px solid rgba(255, 221, 244, .4);
+    border-radius: 999px;
+
+    background: linear-gradient(135deg, #dca8d0, #b99bdf);
+    color: #382449;
+
+    font-family: inherit;
+    font-size: .96rem;
+    font-weight: 700;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .16);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.btn:hover, button:hover {
+    color: #302044;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(238, 183, 228, .3);
+    background: linear-gradient(135deg, #f3c8e2, #c9b1ed);
+}
+
+button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* INPUTS AND FORMS */
+
+input, textarea, select {
+    width: 100%;
+    max-width: 520px;
+    margin: 8px auto;
+    padding: 13px 16px;
+
+    border: 1px solid rgba(231, 198, 235, .7);
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, .94);
+    color: var(--text);
+
+    font: inherit;
+    outline: none;
+
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #d9a8d7;
+    box-shadow: 0 0 0 4px rgba(226, 174, 220, .2);
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+    color: #ffe5f2;
+    font-weight: 600;
+}
+
+/* MESSAGE QUOTE */
+
+blockquote {
+    margin: 22px 0;
+    padding: 26px;
+
+    border-left: 5px solid #e5b4df;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, .12);
+    color: #ffe5f2;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.8;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .1);
+}
+
+/* LISTS */
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+#results li, #admin-list li, .database-card {
+    margin: 12px 0;
+    padding: 18px 20px;
+
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, .1);
+    color: #f9eafa;
+    text-align: left;
+
+    overflow-wrap: anywhere;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .1);
+}
+
+#admin-list li button {
+    margin: 10px 6px 0 0;
+    padding: 8px 16px;
+    font-size: .88rem;
+}
+
+#admin-list li button:last-child {
+    background: #f3d9e5;
+    color: #81334f;
+    border-color: #d9aabd;
+}
+
+.database-card small {
+    color: #e1cde8;
+}
+
+/* STATUS */
+
+#status, #login-status, #count {
+    color: #f3c6e5;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 20px 20px 30px;
+    color: #ddcce7;
+    font-size: .92rem;
+}
+
+/* =====================================
+   SIDEBAR NAVIGATION
+===================================== */
+
+#menu-toggle {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1002;
+
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 14px;
+
+    background: rgba(54, 38, 70, .9);
+    color: #ffe5f2;
+
+    font-size: 25px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .2);
+}
+
+#menu-toggle:hover {
+    background: #765493;
+    color: white;
+}
+
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+
+    display: flex;
+    flex-direction: column;
+
+    width: min(285px, 84vw);
+    height: 100vh;
+    padding: 24px 18px;
+
+    background: linear-gradient(180deg, #302044, #49345f);
+    border-right: 1px solid rgba(255, 255, 255, .2);
+
+    text-align: left;
+
+    transform: translateX(-105%);
+    transition: transform .3s ease;
+
+    box-shadow: 8px 0 28px rgba(0, 0, 0, .25);
+}
+
+#sidebar.show {
+    transform: translateX(0);
+}
+
+#sidebar h2 {
+    margin: 54px 8px 28px;
+    color: #ffe5f2;
+    font-size: 1.45rem;
+    text-align: left;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+}
+
+.nav-links a, #sidebar .admin-link {
+    display: block;
+    padding: 11px 14px;
+    border-radius: 11px;
+
+    color: #f4dff1;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background .2s ease, padding-left .2s ease;
+}
+
+.nav-links a:hover,
+#sidebar .admin-link:hover,
+.nav-links a.active,
+#sidebar .admin-link.active {
+    padding-left: 19px;
+    background: rgba(255, 255, 255, .15);
+    color: white;
+}
+
+#sidebar .admin-link {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 0;
+}
+
+#sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+
+    background: rgba(24, 15, 35, .55);
+    backdrop-filter: blur(3px);
+}
+
+#sidebar-overlay.show {
+    display: block;
+}
+
+/* =====================================
+   PICK A STAR - ANIMATED JAR
+===================================== */
+
+.receive-page {
+    background:
+        radial-gradient(circle at 50% 35%, #755487, transparent 38rem),
+        linear-gradient(145deg, #211831, #39264e, #59416c);
+}
+
+.jar-section {
+    overflow: hidden;
+    padding: 35px 20px;
+}
+
+.jar-link {
+    display: block;
+    width: min(100%, 400px);
+    margin: 20px auto;
+    padding: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    animation: jarFloat 4s ease-in-out infinite;
+    cursor: pointer;
+}
+
+.jar-link:hover {
+    background: transparent;
+    box-shadow: none;
+    transform: scale(1.04);
+}
+
+.kindness-jar {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+
+    filter: drop-shadow(0 0 18px rgba(255, 205, 237, .3));
+
+    transition: filter .4s ease, transform .4s ease;
+}
+
+.jar-link:hover .kindness-jar {
+    filter: drop-shadow(0 0 30px rgba(255, 215, 245, .75));
+}
+
+@keyframes jarFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.jar-opening {
+    animation: jarOpen .9s ease forwards !important;
+}
+
+@keyframes jarOpen {
+    0% {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+
+    40% {
+        transform: scale(1.08);
+        filter: brightness(1.5);
+    }
+
+    75% {
+        transform: scale(1.04);
+        filter: brightness(1.8);
+    }
+
+    100% {
+        transform: scale(1.15);
+        filter: brightness(1.5);
+        opacity: .5;
+    }
+}
+
+.jar-hint {
+    color: #f7d9ef;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    animation: hintGlow 2s infinite alternate;
+}
+
+@keyframes hintGlow {
+    from {
+        text-shadow: 0 0 3px #e8b7df;
+    }
+
+    to {
+        text-shadow: 0 0 15px #ffc8ed;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        padding-top: 82px;
+    }
+
+    header, main, footer {
+        width: min(100% - 22px, 850px);
+    }
+
+    main {
+        padding: 12px 8px 28px;
+    }
+
+    section {
+        padding: 25px 17px;
+        border-radius: 18px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .btn, button {
+        max-width: 100%;
+    }
+
+    blockquote {
+        font-size: 1.15rem;
+        padding: 19px;
+    }
+
+    .jar-link {
+        width: min(100%, 330px);
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* ==================================
+   PICK A STAR - KINDNESS JAR
+================================== */
+
+.jar-section {
+    padding: 30px 20px;
+    overflow: hidden;
+}
+
+/* JAR IMAGE */
+
+.jar-container {
+    display: block;
+
+    width: 340px;
+    height: 510px;
+    max-width: 100%;
+
+    margin: 20px auto;
+
+    background-image: url("jar.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    cursor: pointer;
+
+    filter: drop-shadow(0 0 18px rgba(255, 190, 240, 0.35));
+
+    animation: jarFloat 4s ease-in-out infinite;
+
+    transition: filter 0.3s ease;
+}
+
+/* HOVER GLOW */
+
+.jar-container:hover {
+    filter: drop-shadow(0 0 35px #edb8ed);
+}
+
+/* FLOATING EFFECT */
+
+@keyframes jarFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* JAR OPENING EFFECT */
+
+.jar-opening {
+    animation: jarOpen 0.9s ease forwards !important;
+}
+
+@keyframes jarOpen {
+    0% {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+
+    40% {
+        transform: scale(1.06);
+        filter: brightness(1.5);
+    }
+
+    70% {
+        transform: scale(1.12);
+        filter: brightness(1.9);
+    }
+
+    100% {
+        transform: scale(1.18);
+        filter: brightness(2);
+        opacity: 0.4;
+    }
+}
+
+/* CLICK INSTRUCTION */
+
+.jar-hint {
+    color: #f7d9ef;
+    font-size: 1rem;
+    letter-spacing: 1px;
+
+    animation: hintGlow 2s infinite alternate;
+}
+
+@keyframes hintGlow {
+    from {
+        text-shadow: 0 0 3px #e8b7df;
+    }
+
+    to {
+        text-shadow: 0 0 15px #ffc8ed;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .jar-container {
+        width: 280px;
+        height: 420px;
+    }
+}
